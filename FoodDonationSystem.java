@@ -1,4 +1,14 @@
+import java.util.ArrayList;
+import java.util.Scanner;
 
+public class FoodDonationSystem {
+    static class Donation {
+        int id;
+        String donor;
+        String food;
+        int quantity;
+        String location;
+        boolean claimed;
 
         Donation(int id, String donor, String food, int quantity, String location) {
             this.id = id;
